@@ -1,0 +1,100 @@
+customer_segment,favorite_department,customer_count
+Frequent Small-Basket Customer,produce,11272
+Frequent Small-Basket Customer,dairy eggs,3534
+Frequent Small-Basket Customer,beverages,2546
+Frequent Small-Basket Customer,snacks,1571
+Frequent Small-Basket Customer,frozen,721
+Frequent Small-Basket Customer,alcohol,404
+Frequent Small-Basket Customer,household,327
+Frequent Small-Basket Customer,pantry,239
+Frequent Small-Basket Customer,personal care,128
+Frequent Small-Basket Customer,bakery,120
+Frequent Small-Basket Customer,babies,111
+Frequent Small-Basket Customer,deli,87
+Frequent Small-Basket Customer,breakfast,77
+Frequent Small-Basket Customer,pets,31
+Frequent Small-Basket Customer,canned goods,29
+Frequent Small-Basket Customer,meat seafood,28
+Frequent Small-Basket Customer,dry goods pasta,21
+Frequent Small-Basket Customer,international,5
+Frequent Small-Basket Customer,bulk,3
+Frequent Small-Basket Customer,other,2
+High-Value Loyal Customer,produce,15818
+High-Value Loyal Customer,dairy eggs,3524
+High-Value Loyal Customer,snacks,1113
+High-Value Loyal Customer,beverages,1071
+High-Value Loyal Customer,frozen,574
+High-Value Loyal Customer,babies,174
+High-Value Loyal Customer,household,71
+High-Value Loyal Customer,pantry,50
+High-Value Loyal Customer,pets,46
+High-Value Loyal Customer,alcohol,44
+High-Value Loyal Customer,canned goods,34
+High-Value Loyal Customer,bakery,32
+High-Value Loyal Customer,breakfast,26
+High-Value Loyal Customer,deli,17
+High-Value Loyal Customer,dry goods pasta,14
+High-Value Loyal Customer,personal care,9
+High-Value Loyal Customer,international,4
+High-Value Loyal Customer,meat seafood,3
+Low-Reorder Customer,produce,7204
+Low-Reorder Customer,dairy eggs,2040
+Low-Reorder Customer,beverages,1099
+Low-Reorder Customer,snacks,749
+Low-Reorder Customer,frozen,737
+Low-Reorder Customer,pantry,520
+Low-Reorder Customer,household,405
+Low-Reorder Customer,alcohol,232
+Low-Reorder Customer,personal care,188
+Low-Reorder Customer,babies,138
+Low-Reorder Customer,canned goods,64
+Low-Reorder Customer,bakery,53
+Low-Reorder Customer,breakfast,34
+Low-Reorder Customer,dry goods pasta,33
+Low-Reorder Customer,pets,28
+Low-Reorder Customer,deli,25
+Low-Reorder Customer,meat seafood,20
+Low-Reorder Customer,international,7
+Low-Reorder Customer,missing,1
+Occasional Customer,produce,38052
+Occasional Customer,dairy eggs,11734
+Occasional Customer,beverages,7102
+Occasional Customer,frozen,4385
+Occasional Customer,snacks,4299
+Occasional Customer,pantry,1726
+Occasional Customer,household,1516
+Occasional Customer,alcohol,962
+Occasional Customer,canned goods,673
+Occasional Customer,bakery,572
+Occasional Customer,babies,536
+Occasional Customer,personal care,494
+Occasional Customer,deli,415
+Occasional Customer,breakfast,371
+Occasional Customer,dry goods pasta,304
+Occasional Customer,meat seafood,213
+Occasional Customer,pets,184
+Occasional Customer,international,35
+Occasional Customer,missing,10
+Occasional Customer,other,7
+Occasional Customer,bulk,1
+Regular Customer,produce,44894
+Regular Customer,dairy eggs,11707
+Regular Customer,beverages,6360
+Regular Customer,snacks,4345
+Regular Customer,frozen,3506
+Regular Customer,household,908
+Regular Customer,pantry,676
+Regular Customer,alcohol,574
+Regular Customer,babies,406
+Regular Customer,bakery,296
+Regular Customer,deli,278
+Regular Customer,canned goods,265
+Regular Customer,personal care,229
+Regular Customer,breakfast,224
+Regular Customer,pets,171
+Regular Customer,dry goods pasta,152
+Regular Customer,meat seafood,138
+Regular Customer,international,19
+Regular Customer,missing,5
+Regular Customer,bulk,4
+Regular Customer,other,4

@@ -1,0 +1,21 @@
+pair_label,product_1,product_2,department_1,department_2,pair_count,support,confidence_product_1_to_2,confidence_product_2_to_1,lift
+Sparkling Lemon Water + Lime Sparkling Water,Sparkling Lemon Water,Lime Sparkling Water,beverages,beverages,8874,0.0026520561504302,0.2593902545964748,0.1829238126649076,17.891270639654856
+Lime Sparkling Water + Sparkling Water Grapefruit,Lime Sparkling Water,Sparkling Water Grapefruit,beverages,beverages,13789,0.0041209378249134,0.2842389511873351,0.1740046690642942,12.001856552536712
+Sparkling Lemon Water + Sparkling Water Grapefruit,Sparkling Lemon Water,Sparkling Water Grapefruit,beverages,beverages,9553,0.0028549799870475,0.279237672093771,0.1205501924411634,11.790679885829285
+Jalapeno Peppers + Bunched Cilantro,Jalapeno Peppers,Bunched Cilantro,produce,produce,6034,0.0018033025480838,0.1357174988753936,0.1271654373024236,9.570537740557928
+Orange Bell Pepper + Red Peppers,Orange Bell Pepper,Red Peppers,produce,produce,5529,0.0016523798124553,0.1346828412744811,0.0950244908481567,7.745294587612609
+Green Bell Pepper + Red Peppers,Green Bell Pepper,Red Peppers,produce,produce,7225,0.0021592411186452,0.124558227738988,0.1241728967947065,7.163051789078907
+Bunched Cilantro + Red Onion,Bunched Cilantro,Red Onion,produce,produce,4394,0.001313177228419,0.0926027397260274,0.0987926343953054,6.966667112230702
+Organic Red Bell Pepper + Green Bell Pepper,Organic Red Bell Pepper,Green Bell Pepper,produce,produce,7086,0.0021177000092346,0.1183406259394101,0.1221618825963279,6.826610751921718
+Organic Carrot Bunch + Organic Small Bunch Celery,Organic Carrot Bunch,Organic Small Bunch Celery,produce,produce,5094,0.0015223770599832,0.1356157819072466,0.0720366546935543,6.417140345215173
+Jalapeno Peppers + Organic Cilantro,Jalapeno Peppers,Organic Cilantro,produce,produce,6158,0.0018403608039609,0.138506522717049,0.0842984257357974,6.344343888468606
+Limes + Bunched Cilantro,Limes,Bunched Cilantro,produce,produce,13049,0.0038997837172598,0.0889744988408564,0.2750052687038988,6.274311022232019
+Jalapeno Peppers + Limes,Jalapeno Peppers,Limes,produce,produce,11940,0.0035683514126816,0.2685560053981106,0.0814127914905223,6.127169536414334
+Organic Garlic + Organic Ginger Root,Organic Garlic,Organic Ginger Root,produce,produce,11236,0.0033579561535084,0.0986167673079623,0.2077125004621584,6.100119950532937
+Jalapeno Peppers + Red Onion,Jalapeno Peppers,Red Onion,produce,produce,3526,0.0010537694372793,0.0793072424651372,0.079276929649032,5.96642345008597
+Bunched Cilantro + Roma Tomato,Bunched Cilantro,Roma Tomato,produce,produce,3528,0.0010543671510838,0.0743519494204425,0.0836712913553895,5.9003390008918
+Organic Red Onion + Organic Cilantro,Organic Red Onion,Organic Cilantro,produce,produce,9069,0.0027103332463659,0.1280859838427207,0.1241478439425051,5.86702714680907
+Orange Bell Pepper + Green Bell Pepper,Orange Bell Pepper,Green Bell Pepper,produce,produce,4144,0.0012384630028603,0.1009451427457858,0.0714421170588742,5.823132938095808
+Limes + Organic Cilantro,Limes,Organic Cilantro,produce,produce,18572,0.0055503703883017,0.1266330287740351,0.2542368240930869,5.800473987944011
+Organic Italian Parsley Bunch + Organic Small Bunch Celery,Organic Italian Parsley Bunch,Organic Small Bunch Celery,produce,produce,7681,0.0022955198660642,0.1218800082512178,0.1086206408914783,5.767183636186043
+Blueberries + Raspberries,Blueberries,Raspberries,frozen,produce,6096,0.0018218316760223,0.1046182361118261,0.1000673024836258,5.746340244320618

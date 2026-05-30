@@ -1,0 +1,21 @@
+pair_label,product_1,product_2,department_1,department_2,pair_count,support,confidence_product_1_to_2,confidence_product_2_to_1,lift
+Bag of Organic Bananas + Organic Hass Avocado,Bag of Organic Bananas,Organic Hass Avocado,produce,produce,64761,0.0193542718456176,0.1639809586509001,0.2931993824617321,2.484160406314284
+Bag of Organic Bananas + Organic Strawberries,Bag of Organic Bananas,Organic Strawberries,produce,produce,64702,0.0193366392883858,0.1638315650874838,0.2347873734019892,1.9892589541312344
+Organic Strawberries + Banana,Organic Strawberries,Banana,produce,produce,58330,0.0174323231073467,0.211664979297982,0.118728004380296,1.4416070901448017
+Banana + Organic Avocado,Banana,Organic Avocado,produce,produce,55611,0.0166197311901707,0.1131936062333728,0.3018662063574778,2.055949287422828
+Organic Baby Spinach + Banana,Organic Baby Spinach,Banana,produce,produce,53395,0.0159574642948187,0.2121332512266343,0.1086830412118276,1.4447963949353242
+Bag of Organic Bananas + Organic Baby Spinach,Bag of Organic Bananas,Organic Baby Spinach,produce,produce,52608,0.01572226391276,0.1332084166814372,0.2090065751574263,1.7708286228508512
+Strawberries + Banana,Strawberries,Banana,produce,produce,43180,0.0129046410384918,0.2889357288634614,0.0878908834071863,1.967882437176007
+Banana + Large Lemon,Banana,Large Lemon,produce,produce,43038,0.0128622033583745,0.0876018490059862,0.2676625702771282,1.8229952841403647
+Organic Strawberries + Organic Hass Avocado,Organic Strawberries,Organic Hass Avocado,produce,produce,42333,0.0126515092422991,0.1536158677973851,0.1916587059766295,2.327138831870579
+Bag of Organic Bananas + Organic Raspberries,Bag of Organic Bananas,Organic Raspberries,produce,produce,42283,0.0126365663971873,0.1070645430835844,0.2965084886012216,2.512197131299829
+Organic Strawberries + Organic Baby Spinach,Organic Strawberries,Organic Baby Spinach,produce,produce,39773,0.0118864355725784,0.1443262681573571,0.1580143421862895,1.9186256623220597
+Organic Baby Spinach + Organic Hass Avocado,Organic Baby Spinach,Organic Hass Avocado,produce,produce,36153,0.010804573586489,0.1436324268488905,0.1636793328413551,2.175898901777081
+Organic Strawberries + Organic Raspberries,Organic Strawberries,Organic Raspberries,produce,produce,35533,0.0106192823071035,0.1289403687535607,0.2491742810459808,3.025498593297621
+Banana + Organic Fuji Apple,Banana,Organic Fuji Apple,produce,produce,35153,0.0105057166842543,0.0715522979252622,0.3784409348792645,2.577484176798708
+Banana + Limes,Banana,Limes,produce,produce,33103,0.0098930600346733,0.0673796181896269,0.2257125323878358,1.53728211489705
+Banana + Cucumber Kirby,Banana,Cucumber Kirby,produce,produce,32840,0.0098144606693856,0.0668442939113478,0.3292956842611904,2.2427658782264213
+Banana + Organic Whole Milk,Banana,Organic Whole Milk,produce,dairy eggs,32685,0.0097681378495392,0.0665287986142632,0.2288657195073277,1.5587578305449066
+Organic Baby Spinach + Organic Avocado,Organic Baby Spinach,Organic Avocado,produce,produce,32291,0.0096503882300588,0.1282890685524721,0.1752811794337328,2.3301300122093846
+Banana + Organic Hass Avocado,Banana,Organic Hass Avocado,produce,produce,32169,0.0096139276879862,0.0654785045930008,0.1456421447230811,0.9919390026307048
+Banana + Honeycrisp Apple,Banana,Honeycrisp Apple,produce,produce,29639,0.0088578197253325,0.060328807163168,0.3557249159865578,2.422769995906803
